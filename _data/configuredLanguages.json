@@ -98,5 +98,15 @@
     "defectKey": "Defect_Hebrew",
     "assetKey": "Asset_Hebrew",
     "icon": "/node_modules/svg-country-flags/svg/il.svg"
+  },
+  {
+    "title": "Dutch",
+    "locale": "nl",
+    "dir": "ltr",
+    "path": "/nl",
+    "languageKey": "Dutch",
+    "defectKey": "Defect_Dutch",
+    "assetKey": "Asset_Dutch",
+    "icon": "/node_modules/svg-country-flags/svg/nl.svg"
   }
 ]
